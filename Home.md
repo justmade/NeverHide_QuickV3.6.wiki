@@ -1,7 +1,6 @@
 ###Welcome to the NeverHide_QuickV3.6 wiki!
-|ColorID | Name | Third Header
-|:-----| :-- | :-----------|
-|30001 | 蓝  | Content Cell|
-|30002 | 绿  | Content Cell|
-|30003 | 红  | Content Cell|
-|30004 | 黄  | Content Cell|
+|id|ColorID | Name | Third Header
+|:---|:-----| :-- | :-----------|
+|10100|30001 | 蓝  | Content Cell|
+|10101|30002 | 绿  | Content Cell|
+|10102|30003 | 红  | Content Cell|
