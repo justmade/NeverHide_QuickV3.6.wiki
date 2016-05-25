@@ -10,3 +10,4 @@
 |10203|0 | 下降  | wall_control|
 |10204|0 | 上升 | wall_control|
 |10205|0 | 暂停  | wall_control|
+|10300|0 | 出口  | exit|
