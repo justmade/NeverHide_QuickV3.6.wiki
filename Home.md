@@ -2,7 +2,7 @@
 
 * block 
 
-|id|ColorID | Name |type|
+|id|ColorID | Name |type
 |---|-----| -- | -----------|
 |10100|30001 | 蓝色砖块-c  | block|
 |10101|30001 | 蓝色砖块-c2  | block|
@@ -33,7 +33,7 @@
 
 * prop 
 
-|id|ColorID | Name |type|
+|id|ColorID | Name |type
 |---|-----| -- | -----------|
 |10200|30003 | 红色变色道具  | color_change|
 |10201|30002 | 绿色变色道具  | color_change|
